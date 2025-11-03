@@ -1,0 +1,11 @@
+what is css grid and  how it different from flexbox ?
+display:grid;
+gird-template-columns and grid-template-rows
+units:px,%,fr,auto;
+grid gap,rows-gap,columns-gaps
+repeat() function
+minmax() function
+grid-columns-start,grid-columns-end,gird-row-start,gird-row-end
+shorthand:grid columns and gird row
+gird-template-area , gird-area
+alignment: justify-item, align-item,justify-content,align-content
